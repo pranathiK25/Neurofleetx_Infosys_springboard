@@ -101,7 +101,7 @@ src/
 2. **Environment Configuration**:
    Create a `.env` file in the root directory:
    ```
-   VITE_API_URL=http://localhost:5000/api
+   VITE_API_URL=http://localhost:8080/api
    ```
 
 3. **Start the development server**:

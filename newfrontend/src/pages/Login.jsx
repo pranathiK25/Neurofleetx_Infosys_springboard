@@ -16,12 +16,6 @@ const Login = () => {
   const { login, loading, error, clearError } = useAuth();
   const navigate = useNavigate();
 
-  const roleOptions = [
-    { value: ROLES.ADMIN, label: 'Admin', icon: <FaUserTie className="text-purple-600" /> },
-    { value: ROLES.FLEET_MANAGER, label: 'Fleet Manager', icon: <FaCar className="text-blue-600" /> },
-    { value: ROLES.DRIVER, label: 'Driver', icon: <FaIdCard className="text-green-600" /> },
-    { value: ROLES.CUSTOMER, label: 'Customer', icon: <FaUser className="text-orange-600" /> }
-  ];
 
   const validateForm = () => {
     const newErrors = {};

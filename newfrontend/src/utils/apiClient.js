@@ -1,5 +1,5 @@
 // API Client for backend communication
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'http://localhost:8080/api';
 
 class ApiClient {
   constructor() {
@@ -47,7 +47,7 @@ class ApiClient {
       
       // If it's a network error or CORS issue, provide helpful message
       if (error.message.includes('Failed to fetch') || error.message.includes('CORS')) {
-        throw new Error('Unable to connect to backend. Please ensure the backend server is running on http://localhost:5000');
+        throw new Error('Unable to connect to backend. Please ensure the backend server is running on http://localhost:8080');
       }
       
       throw error;
