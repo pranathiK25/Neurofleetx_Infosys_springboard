@@ -59,6 +59,12 @@ public class AuthController {
                 return ResponseEntity.badRequest().body(error);
             }
             
+            // Upgrade legacy password hashes to BCrypt after a successful login
+            if (passwordEncoder.isLegacyHash(user.getPassword())) {
+                user.setPassword(passwordEncoder.encode(password));
+                userRepository.save(user);
+            }
+            
             // Generate JWT token (simple UUID for now)
             String token = UUID.randomUUID().toString();
             
